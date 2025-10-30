@@ -1,0 +1,96 @@
+<view class="detail-container" >
+    <view class="content_detail" bind:tap="authTap">
+                    <swiper indicator-dots="{{false}}" autoplay="{{false}}"
+                            interval="{{5000}}" class="swiper"
+                            vertical="{{false}}" interval="{{5000}}"
+                            duration="{{500}}" indicator-color='#f56c6c30'
+                            indicator-active-color="#f56c6c"
+                            autoplay="{{false}}" circular="{{false}}">
+                        <swiper-item class="swiper-item" wx:for="{{picture}}" bindtap="previewImgTap" data-currenturl="{{baseURL}}{{item}}"  wx:key="index">
+                            <image wx:if="{{item.length > 1}}" src="{{baseURL}}{{item}}" mode="aspectFit" class="swiper-img"></image>
+                            <view wx:if="$conf.menu.flag" class="swiper-title">{{item.title}}</view>
+                        </swiper-item>
+                    </swiper>
+        <view class="detail-box">
+                                        <view class="price-box">
+                        <view wx:if="{{islike}}" class="iconfont icon-likefill1  storeUp"
+                              bind:tap="cancelLikeTap"></view>
+                        <view wx:else="" class="iconfont   icon-likeline2 cancel-storeUp"
+                              bind:tap="likeTap"></view>
+                    </view>
+                    <view class="detail-item-box">
+                        <view class="detail-item-label">项目名称：</view>
+                        <view class="detail-item-text">{{detailList.xiangmumingcheng}}</view>
+                    </view>
+                    <view class="detail-item-box">
+                        <view class="detail-item-label">项目类型：</view>
+                        <view class="detail-item-text">{{detailList.xiangmuleixing}}</view>
+                    </view>
+                    <view class="detail-item-box">
+                        <view class="detail-item-label">新增时间：</view>
+                                                <view class="detail-item-text">{{detailList.xinzengshijian}}</view>
+                    </view>
+                    <view class="detail-item-box">
+                        <view class="detail-item-label">难度等级：</view>
+                        <view class="detail-item-text">{{detailList.nandudengji}}</view>
+                    </view>
+    <view class="detail-item-box">
+        <view class="detail-item-label">训练地点：</view>
+                <view class="detail-item-text">{{detailList.xunliandidian}}</view>
+    </view>
+    <view class="detail-item-box">
+        <view class="detail-item-label">收藏数：</view>
+                <view class="detail-item-text">{{detailList.storeupNumber}}</view>
+    </view>
+    <view class="detail-item-box">
+        <view class="detail-item-label">评论数：</view>
+                <view class="detail-item-text">{{detailList.discussNumber}}</view>
+    </view>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                    <view class="textarea-box">
+                        <view class="textarea-label">详情</view>
+                        <view class="textarea-text">
+                            <rich-text nodes="{{detailList.xiangqing}}"></rich-text>
+                        </view>
+                    </view>
+                            <view class="commment-box">
+                    <view class="commment-header">
+                        <view class="commment-title">评论</view>
+                        <view class="comment-add-box" bind:tap="addCommentap">
+                                                                                    <view class="comment-add-icon" class="iconfont icon-xinzeng2"></view>
+                            <view class="comment-add-text">添加评论</view>
+
+                        </view>
+                    </view>
+                    <view class="commment-item-box" wx:for="{{commmentList}}" wx:key="index">
+                        <view class="commmentuser">
+                            <image class="item-avatar" src="{{baseURL+item.avatarurl}}" mode="aspectFit"/>
+                            <view class="item-nickname">{{item.nickname}}</view>
+                        </view>
+                        <view class="commment-item-content">
+                            <rich-text nodes="{{item.content}}"/>
+                            <view wx:if="{{item.reply}}">
+                                回复：
+                                <rich-text nodes="{{item.reply}}"/>
+                            </view>
+                            <view class="commment-time">{{item.addtime}}</view>
+                        </view>
+
+                                            </view>
+                </view>
+        </view>
+
+        <view class="operate_box_detail">
+                        <view wx:if="{{yundongjiluisAuthFront}}">
+                            <button class="common-btn" data-info="yundongjilu,'','',''" bind:tap="onAcrossTap">运动</button>
+                        </view>
+                        <view wx:else="">
+                            <button class="common-btn" wx:if="{{isAuthyundongjilu}}" data-info="yundongjilu,'','',''" bind:tap="onAcrossTap">运动</button>
+                        </view>
+                                                                                                                                                                                                            
+            
+        </view>
+    </view>
+
+
+</view>

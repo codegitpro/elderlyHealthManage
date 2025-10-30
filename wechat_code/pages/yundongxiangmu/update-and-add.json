@@ -1,0 +1,11 @@
+
+{
+  "usingComponents": {
+  "rating":"/component/rating/index",
+    "com-date": "/component/com-date/com-date",
+    "com-edit": "/component/com-editor/com-editor"
+  },
+  "navigationBarTitleText": "运动项目",
+  "navigationBarBackgroundColor":"#D6F0FF",
+  "navigationBarTextStyle": "black"
+}

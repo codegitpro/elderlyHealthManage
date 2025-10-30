@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.cl.dao.JiuzhentixingDao">
+
+	<!-- 可根据自己的需求，是否要使用 -->
+    <resultMap type="com.cl.entity.JiuzhentixingEntity" id="jiuzhentixingMap">
+        <result property="yiyuanmingcheng" column="yiyuanmingcheng"/>
+        <result property="yiliaoxiangmu" column="yiliaoxiangmu"/>
+        <result property="leixing" column="leixing"/>
+        <result property="zhaopian" column="zhaopian"/>
+        <result property="feiyong" column="feiyong"/>
+        <result property="yonghuming" column="yonghuming"/>
+        <result property="yonghuxingming" column="yonghuxingming"/>
+        <result property="tixingshijian" column="tixingshijian"/>
+        <result property="tixingneirong" column="tixingneirong"/>
+    </resultMap>
+
+    <select id="selectListView"
+		resultType="com.cl.entity.view.JiuzhentixingView" >
+
+		SELECT  jiuzhentixing.* FROM jiuzhentixing  jiuzhentixing 	        
+        <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectView"
+		resultType="com.cl.entity.view.JiuzhentixingView" >
+		SELECT * FROM jiuzhentixing  jiuzhentixing <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+
+
+
+</mapper>

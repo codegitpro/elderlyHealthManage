@@ -1,0 +1,52 @@
+<view class="detail-container" >
+    <view class="content_detail" bind:tap="authTap">
+        <view class="detail-box">
+                    <view class="detail-item-box">
+                        <view class="detail-item-label">项目名称：</view>
+                        <view class="detail-item-text">{{detailList.xiangmumingcheng}}</view>
+                    </view>
+                    <view class="detail-item-box">
+                        <view class="detail-item-label">运动形式：</view>
+                        <view class="detail-item-text">{{detailList.yundongxingshi}}</view>
+                    </view>
+                    <view class="detail-item-box">
+                        <view class="detail-item-label">消耗能量：</view>
+                        <view class="detail-item-text">{{detailList.xiaohaonengliang}}</view>
+                    </view>
+                    <view class="detail-item-box">
+                        <view class="detail-item-label">开始时间：</view>
+                                                <view class="detail-item-text">{{detailList.kaishishijian}}</view>
+                    </view>
+                    <view class="detail-item-box">
+                        <view class="detail-item-label">结束时间：</view>
+                                                <view class="detail-item-text">{{detailList.jieshushijian}}</view>
+                    </view>
+                    <view class="detail-item-box">
+                        <view class="detail-item-label">记录时间：</view>
+                                                <view class="detail-item-text">{{detailList.jilushijian}}</view>
+                    </view>
+                    <view class="detail-item-box">
+                        <view class="detail-item-label">用户名：</view>
+                        <view class="detail-item-text">{{detailList.yonghuming}}</view>
+                    </view>
+                    <view class="detail-item-box">
+                        <view class="detail-item-label">用户姓名：</view>
+                        <view class="detail-item-text">{{detailList.yonghuxingming}}</view>
+                    </view>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                    </view>
+
+        <view class="operate_box_detail">
+                        <view wx:if="{{yundongtixingisAuthFront}}">
+                            <button class="common-btn" data-info="yundongtixing,'','',''" bind:tap="onAcrossTap">运动提醒</button>
+                        </view>
+                        <view wx:else="">
+                            <button class="common-btn" wx:if="{{isAuthyundongtixing}}" data-info="yundongtixing,'','',''" bind:tap="onAcrossTap">运动提醒</button>
+                        </view>
+                                                                                                                                                                                                            
+            
+        </view>
+    </view>
+
+
+</view>

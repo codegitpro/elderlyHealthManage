@@ -1,0 +1,65 @@
+
+<view class="update-container">
+<view class="content">
+<view class="form-box">
+<view class="item-box">
+<view class="item-label">项目名称</view>
+<input  class="item-input"
+
+type="text"  disabled="{{ro.xiangmumingcheng==true}}"  placeholder="项目名称" model:value="{{xiangmumingcheng}}" />
+</view>
+<view class="item-box">
+<view class="item-label" >项目类型</view>
+<picker   class="down-item-picker"     bindchange="xiangmuleixingChange" value="{{xiangmuleixingIndex}}"  range="{{xiangmuleixingList}}">
+<view class="down-item-picker-text">
+{{xiangmuleixingIndex||xiangmuleixingIndex==0?xiangmuleixingList[xiangmuleixingIndex]:"请选择项目类型"}}
+</view>
+</picker>
+</view>
+<view class="item-box"  >
+<view class="item-label">新增时间</view>
+<view class="down-item-picker"  bindtap="onxinzengshijianTap">
+<view class="item-input" >{{xinzengshijian}}</view>
+</view>
+</view>
+<com-date isShowPicker="{{showxinzengshijian}}" bind:dateHandler="xinzengshijianTap"></com-date>
+<view class="item-box">
+<view class="item-label" >难度等级</view>
+<picker   class="down-item-picker"     bindchange="nandudengjiChange" value="{{nandudengjiIndex}}"  range="{{nandudengjiList}}">
+<view class="down-item-picker-text">
+{{nandudengjiIndex||nandudengjiIndex==0?nandudengjiList[nandudengjiIndex]:"请选择难度等级"}}
+</view>
+</picker>
+</view>
+<view class="item-box">
+<view class="item-label">训练地点</view>
+<input  class="item-input"
+
+type="text"  disabled="{{ro.xunliandidian==true}}"  placeholder="训练地点" model:value="{{xunliandidian}}" />
+</view>
+<view class="item-box">
+<view class="item-label">收藏数</view>
+<input  class="item-input"
+
+type="text"  disabled="{{ro.storeupNumber==true}}"  placeholder="收藏数" model:value="{{storeupNumber}}" />
+</view>
+<view class="item-box"    bindtap="uploadfengmian">
+<view   class="item-label">封面</view>
+<image  src="{{fengmianPath?fengmianPath:imgIcon}}" mode="aspectFill"  class="item-img"></image>
+</view>
+<view class="item-box"  >
+<view class="item-label" style="width: 100%;">详情</view>
+<com-edit class="item_edit"> </com-edit>
+</view>
+
+</view>
+
+
+<view class="btn-box">
+<button     class="submit-btn" bindtap="submit">提交</button>
+</view>
+
+
+</view>
+
+</view>

@@ -1,0 +1,67 @@
+
+<view class="update-container">
+<view class="content">
+<view class="form-box">
+<view class="item-box">
+<view class="item-label">项目名称</view>
+<input  class="item-input"
+
+type="text"  disabled="{{ro.xiangmumingcheng==true}}"  placeholder="项目名称" model:value="{{xiangmumingcheng}}" />
+</view>
+<view class="item-box">
+<view class="item-label">运动形式</view>
+<input  class="item-input"
+
+type="text"  disabled="{{ro.yundongxingshi==true}}"  placeholder="运动形式" model:value="{{yundongxingshi}}" />
+</view>
+<view class="item-box">
+<view class="item-label">消耗能量</view>
+<input  class="item-input"
+
+type="text"  disabled="{{ro.xiaohaonengliang==true}}"  placeholder="消耗能量" model:value="{{xiaohaonengliang}}" />
+</view>
+<view class="item-box"  >
+<view class="item-label">开始时间</view>
+<view class="down-item-picker"  bindtap="onkaishishijianTap">
+<view class="item-input" >{{kaishishijian}}</view>
+</view>
+</view>
+<com-date isShowPicker="{{showkaishishijian}}" bind:dateHandler="kaishishijianTap"></com-date>
+<view class="item-box"  >
+<view class="item-label">结束时间</view>
+<view class="down-item-picker"  bindtap="onjieshushijianTap">
+<view class="item-input" >{{jieshushijian}}</view>
+</view>
+</view>
+<com-date isShowPicker="{{showjieshushijian}}" bind:dateHandler="jieshushijianTap"></com-date>
+<view class="item-box"  >
+<view class="item-label">记录时间</view>
+<view class="down-item-picker"  bindtap="onjilushijianTap">
+<view class="item-input" >{{jilushijian}}</view>
+</view>
+</view>
+<com-date isShowPicker="{{showjilushijian}}" bind:dateHandler="jilushijianTap"></com-date>
+<view class="item-box">
+<view class="item-label">用户名</view>
+<input  class="item-input"
+
+type="text"  disabled="{{ro.yonghuming==true}}"  placeholder="用户名" model:value="{{yonghuming}}" />
+</view>
+<view class="item-box">
+<view class="item-label">用户姓名</view>
+<input  class="item-input"
+
+type="text"  disabled="{{ro.yonghuxingming==true}}"  placeholder="用户姓名" model:value="{{yonghuxingming}}" />
+</view>
+
+</view>
+
+
+<view class="btn-box">
+<button     class="submit-btn" bindtap="submit">提交</button>
+</view>
+
+
+</view>
+
+</view>

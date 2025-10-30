@@ -1,0 +1,75 @@
+
+<view class="update-container">
+<view class="content">
+<view class="form-box">
+<view class="item-box">
+<view class="item-label">运动名称</view>
+<input  class="item-input"
+
+type="text"  disabled="{{ro.yundongmingcheng==true}}"  placeholder="运动名称" model:value="{{yundongmingcheng}}" />
+</view>
+<view class="item-box">
+<view class="item-label">运动时长</view>
+<input  class="item-input"
+
+type="text"  disabled="{{ro.yundongshizhang==true}}"  placeholder="运动时长" model:value="{{yundongshizhang}}" />
+</view>
+<view class="item-box">
+<view class="item-label">运动目标</view>
+<input  class="item-input"
+
+type="text"  disabled="{{ro.yundongmubiao==true}}"  placeholder="运动目标" model:value="{{yundongmubiao}}" />
+</view>
+<view class="item-box">
+<view class="item-label">运动强度</view>
+<input  class="item-input"
+
+type="text"  disabled="{{ro.yundongqiangdu==true}}"  placeholder="运动强度" model:value="{{yundongqiangdu}}" />
+</view>
+<view class="item-box">
+<view class="item-label">体重</view>
+<input  class="item-input"
+
+type="text"  disabled="{{ro.tizhong==true}}"  placeholder="体重" model:value="{{tizhong}}" />
+</view>
+<view class="item-box">
+<view class="item-label">身高</view>
+<input  class="item-input"
+
+type="text"  disabled="{{ro.shengao==true}}"  placeholder="身高" model:value="{{shengao}}" />
+</view>
+<view class="item-box">
+<view class="item-label">用户名</view>
+<input  class="item-input"
+
+type="text"  disabled="{{ro.yonghuming==true}}"  placeholder="用户名" model:value="{{yonghuming}}" />
+</view>
+<view class="item-box">
+<view class="item-label">用户姓名</view>
+<input  class="item-input"
+
+type="text"  disabled="{{ro.yonghuxingming==true}}"  placeholder="用户姓名" model:value="{{yonghuxingming}}" />
+</view>
+<view class="item-box"  >
+<view class="item-label">制定时间</view>
+<view class="down-item-picker"  bindtap="onzhidingshijianTap">
+<view class="item-input" >{{zhidingshijian}}</view>
+</view>
+</view>
+<com-date isShowPicker="{{showzhidingshijian}}" bind:dateHandler="zhidingshijianTap"></com-date>
+<view class="item-box"  >
+<view class="item-label" style="width: 100%;">详情</view>
+<com-edit class="item_edit"> </com-edit>
+</view>
+
+</view>
+
+
+<view class="btn-box">
+<button     class="submit-btn" bindtap="submit">提交</button>
+</view>
+
+
+</view>
+
+</view>

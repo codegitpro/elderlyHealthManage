@@ -1,0 +1,50 @@
+<view class="detail-container" >
+    <view class="content_detail" bind:tap="authTap">
+        <view class="detail-box">
+    <view class="detail-item-box">
+        <view class="detail-item-label">标题：</view>
+                <view class="detail-item-text">{{detailList.biaoti}}</view>
+    </view>
+                    <view class="detail-item-box">
+                        <view class="detail-item-label">食谱名称：</view>
+                        <view class="detail-item-text">{{detailList.shipumingcheng}}</view>
+                    </view>
+                    <view class="detail-item-box">
+                        <view class="detail-item-label">食谱分类：</view>
+                        <view class="detail-item-text">{{detailList.shipufenlei}}</view>
+                    </view>
+    <view class="detail-item-box">
+        <view class="detail-item-label">所需食材：</view>
+                <view class="detail-item-text">{{detailList.suoxushicai}}</view>
+    </view>
+                    <view class="detail-item-box">
+                        <view class="detail-item-label">食用日期：</view>
+                        <view class="detail-item-text">{{detailList.shiyongriqi}}</view>
+                    </view>
+                    <view class="detail-item-box">
+                        <view class="detail-item-label">发布时间：</view>
+                                                <view class="detail-item-text">{{detailList.fabushijian}}</view>
+                    </view>
+                    <view class="detail-item-box">
+                        <view class="detail-item-label">用户名：</view>
+                        <view class="detail-item-text">{{detailList.yonghuming}}</view>
+                    </view>
+                    <view class="detail-item-box">
+                        <view class="detail-item-label">用户姓名：</view>
+                        <view class="detail-item-text">{{detailList.yonghuxingming}}</view>
+                    </view>
+    <view class="detail-item-box">
+        <view class="detail-item-label">备注：</view>
+                <view class="detail-item-text">{{detailList.beizhu}}</view>
+    </view>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                    </view>
+
+        <view class="operate_box_detail">
+                                                                                                                                                                                                            
+            
+        </view>
+    </view>
+
+
+</view>

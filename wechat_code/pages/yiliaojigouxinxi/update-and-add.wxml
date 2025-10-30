@@ -1,0 +1,62 @@
+
+<view class="update-container">
+<view class="content">
+<view class="form-box">
+<view class="item-box">
+<view class="item-label">医院名称</view>
+<input  class="item-input"
+
+type="text"  disabled="{{ro.yiyuanmingcheng==true}}"  placeholder="医院名称" model:value="{{yiyuanmingcheng}}" />
+</view>
+<view class="item-box">
+<view class="item-label">医疗项目</view>
+<input  class="item-input"
+
+type="text"  disabled="{{ro.yiliaoxiangmu==true}}"  placeholder="医疗项目" model:value="{{yiliaoxiangmu}}" />
+</view>
+<view class="item-box">
+<view class="item-label" >类型</view>
+<picker   class="down-item-picker"     bindchange="leixingChange" value="{{leixingIndex}}"  range="{{leixingList}}">
+<view class="down-item-picker-text">
+{{leixingIndex||leixingIndex==0?leixingList[leixingIndex]:"请选择类型"}}
+</view>
+</picker>
+</view>
+<view class="item-box"    bindtap="uploadzhaopian">
+<view   class="item-label">照片</view>
+<image  src="{{zhaopianPath?zhaopianPath:imgIcon}}" mode="aspectFill"  class="item-img"></image>
+</view>
+<view class="item-box">
+<view class="item-label">费用</view>
+<input  class="item-input"
+
+type="text"  disabled="{{ro.feiyong==true}}"  placeholder="费用" model:value="{{feiyong}}" />
+</view>
+<view class="item-box">
+<view class="item-label">项目简介</view>
+<input  class="item-input"
+
+type="text"  disabled="{{ro.xiangmujianjie==true}}"  placeholder="项目简介" model:value="{{xiangmujianjie}}" />
+</view>
+<view class="item-box">
+<view class="item-label">收藏数</view>
+<input  class="item-input"
+
+type="text"  disabled="{{ro.storeupNumber==true}}"  placeholder="收藏数" model:value="{{storeupNumber}}" />
+</view>
+<view class="item-box"  >
+<view class="item-label" style="width: 100%;">项目详情</view>
+<com-edit class="item_edit"> </com-edit>
+</view>
+
+</view>
+
+
+<view class="btn-box">
+<button     class="submit-btn" bindtap="submit">提交</button>
+</view>
+
+
+</view>
+
+</view>

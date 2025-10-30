@@ -1,0 +1,154 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/login/login",
+    "pages/forget/forget",
+  "pages/yonghu/register",
+
+
+    "pages/pay-confirm/pay-confirm",
+    "pages/user-info/user-info",
+    "pages/reply/reply",
+    "component/dateTimePicker/dateTime",
+    "component/timetable/timetable",
+    "component/com-date/com-date",
+    "component/com-editor/com-editor",
+    "component/comment-item/comment-item",
+    "component/com-popup/com-popup",
+    "component/com-video/com-video",
+    "component/com-manySel/com-manySel",
+    "component/tree-menu/tree-menu",
+    "component/musicPlayer/musicPlayer",
+
+
+  "pages/news/detail",
+  "pages/news/list",
+  "pages/syslog/detail",
+  "pages/syslog/update-and-add",
+  "pages/syslog/list",
+  "pages/yonghu/detail",
+  "pages/yonghu/update-and-add",
+  "pages/yonghu/list",
+  "pages/jiankangzixun/detail",
+  "pages/jiankangzixun/update-and-add",
+  "pages/jiankangzixun/list",
+  "pages/storeup/list",
+  "pages/leixing/detail",
+  "pages/leixing/update-and-add",
+  "pages/leixing/list",
+  "pages/yiliaojigouxinxi/detail",
+  "pages/yiliaojigouxinxi/update-and-add",
+  "pages/yiliaojigouxinxi/list",
+  "pages/yuyuejilu/detail",
+  "pages/yuyuejilu/update-and-add",
+  "pages/yuyuejilu/list",
+  "pages/jiuzhentixing/detail",
+  "pages/jiuzhentixing/update-and-add",
+  "pages/jiuzhentixing/list",
+  "pages/xiangmuleixing/detail",
+  "pages/xiangmuleixing/update-and-add",
+  "pages/xiangmuleixing/list",
+  "pages/yundongxiangmu/detail",
+  "pages/yundongxiangmu/update-and-add",
+  "pages/yundongxiangmu/list",
+  "pages/yundongjilu/detail",
+  "pages/yundongjilu/update-and-add",
+  "pages/yundongjilu/list",
+  "pages/yundongjihua/detail",
+  "pages/yundongjihua/update-and-add",
+  "pages/yundongjihua/list",
+  "pages/yinshijihua/detail",
+  "pages/yinshijihua/update-and-add",
+  "pages/yinshijihua/list",
+  "pages/yundongtixing/detail",
+  "pages/yundongtixing/update-and-add",
+  "pages/yundongtixing/list",
+  "pages/discussjiankangzixun/detail",
+  "pages/discussjiankangzixun/update-and-add",
+  "pages/discussjiankangzixun/list",
+  "pages/discussyiliaojigouxinxi/detail",
+  "pages/discussyiliaojigouxinxi/update-and-add",
+  "pages/discussyiliaojigouxinxi/list",
+  "pages/discussyundongxiangmu/detail",
+  "pages/discussyundongxiangmu/update-and-add",
+  "pages/discussyundongxiangmu/list",
+    "pages/center/center"
+  ],
+  "permission": {
+    "scope.userLocation": {
+      "desc": "你的位置信息将用于小程序位置接口的"
+    },
+    "scope.getFuzzyLocation": {
+      "desc": "你的位置信息将用于小程序位置接口的"
+    },
+    "scope.getLocation": {
+      "desc": "你的位置信息将用于小程序位置接口的"
+    }
+  },
+  "requiredPrivateInfos": [ "chooseLocation","getLocation"],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#fff",
+    "navigationBarTitleText": "Weixin",
+    "navigationBarTextStyle": "black"
+  },
+
+  "tabBar": {
+    "selectedColor": "#33a3dc",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "iconPath": "static/tabs/2/index.png",
+        "selectedIconPath": "static/tabs/2/index1.png",
+        "text": "首页"
+      },
+
+
+
+
+
+
+  {
+  "pagePath": "pages/jiankangzixun/list",
+    "iconPath": "/static/tabs/2/icon1.png",
+    "selectedIconPath": "/static/tabs/2/icon1_act.png",
+      "text": "健康资讯"
+  },
+
+
+
+  {
+  "pagePath": "pages/yiliaojigouxinxi/list",
+    "iconPath": "/static/tabs/2/icon2.png",
+    "selectedIconPath": "/static/tabs/2/icon2_act.png",
+      "text": "医疗机构信息"
+  },
+
+
+
+
+  {
+  "pagePath": "pages/yundongxiangmu/list",
+    "iconPath": "/static/tabs/2/icon3.png",
+    "selectedIconPath": "/static/tabs/2/icon3_act.png",
+      "text": "运动项目"
+  },
+
+
+
+
+
+
+
+
+{
+"pagePath": "pages/center/center",
+"iconPath": "static/tabs/2/mine.png",
+"selectedIconPath": "static/tabs/2/mine1.png",
+"text": "我的"
+}
+
+    ]
+  },
+  "sitemapLocation": "sitemap.json"
+}
